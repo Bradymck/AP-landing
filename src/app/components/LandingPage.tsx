@@ -5,7 +5,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
-import { Gamepad2, ExternalLink, MessageSquare, Code, CuboidIcon as Cube, X, MapPin } from 'lucide-react'
+import { Gamepad2, ExternalLink, MessageSquare, Code, CuboidIcon as Cube, X } from 'lucide-react'
 import dynamic from 'next/dynamic'
 
 const Twitter = dynamic(() => import('lucide-react').then(mod => mod.Twitter), {
@@ -17,22 +17,6 @@ const Twitch = dynamic(() => import('lucide-react').then(mod => mod.Twitch), {
   ssr: false
 })
 const Send = dynamic(() => import('lucide-react').then(mod => mod.Send), {
-  loading: () => <div className="w-6 h-6 bg-purple-300/20 rounded animate-pulse" />,
-  ssr: false
-})
-const BarChart2 = dynamic(() => import('lucide-react').then(mod => mod.BarChart2), {
-  loading: () => <div className="w-6 h-6 bg-purple-300/20 rounded animate-pulse" />,
-  ssr: false
-})
-const Activity = dynamic(() => import('lucide-react').then(mod => mod.Activity), {
-  loading: () => <div className="w-6 h-6 bg-purple-300/20 rounded animate-pulse" />,
-  ssr: false
-})
-const TrendingUp = dynamic(() => import('lucide-react').then(mod => mod.TrendingUp), {
-  loading: () => <div className="w-6 h-6 bg-purple-300/20 rounded animate-pulse" />,
-  ssr: false
-})
-const LineChart = dynamic(() => import('lucide-react').then(mod => mod.LineChart), {
   loading: () => <div className="w-6 h-6 bg-purple-300/20 rounded animate-pulse" />,
   ssr: false
 })
@@ -102,10 +86,6 @@ export default function LandingPage() {
                 Vision
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-blue-500 group-hover:w-full transition-all duration-300"></span>
               </Link>
-              <Link href="#tokens" className="text-white text-shadow-glow hover:text-purple-300 transition-colors relative group">
-                Tokens
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-blue-500 group-hover:w-full transition-all duration-300"></span>
-              </Link>
               <Link 
                 href="#" 
                 
@@ -128,9 +108,6 @@ export default function LandingPage() {
               </Link>
               <Link href="#vision" className="block px-4 py-2 text-white hover:bg-purple-800/50 rounded transition-colors" onClick={() => setIsMenuOpen(false)}>
                 Vision
-              </Link>
-              <Link href="#tokens" className="block px-4 py-2 text-white hover:bg-purple-800/50 rounded transition-colors" onClick={() => setIsMenuOpen(false)}>
-                Tokens
               </Link>
               <Link 
                 href="https://discord.gg/aquaprime" 
@@ -415,138 +392,6 @@ export default function LandingPage() {
           </div>
         </section>
 
-        {/* Tokens Section */}
-        <section id="tokens" className="relative py-24 bg-black/20">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <div className="mb-12">
-                <h2 className="text-3xl md:text-5xl font-bold mb-4 text-shadow-glow text-outline-strong">Our Tokens</h2>
-                <div className="space-y-6">
-                  <div className="bg-gradient-to-r from-purple-900/60 to-blue-900/60 p-6 rounded-xl border border-purple-500/50 flex flex-col md:flex-row items-start gap-8">
-                    <div className="w-24 h-24 relative flex-shrink-0 mx-auto md:mx-0">
-                      <Image
-                        src="/moonstone.png"
-                        alt="Moonstone Logo"
-                        width={96}
-                        height={96}
-                        className="object-contain drop-shadow-[0_0_15px_rgba(147,197,253,0.5)]"
-                      />
-                    </div>
-                    <div>
-                      <h3 className="text-2xl font-bold text-white text-shadow-glow mb-3">Moonstone ($MSTN) - The OG Token</h3>
-                      <p className="text-lg text-white text-shadow-glow mb-4">
-                        Moonstone ($MSTN) is our OG token we used as we explored a tentative ERC20 token integration based on community ideas. While its full utility (or lack thereof) is still in development, it represents our community's support, patronage, and belief in the future of Aqua Prime. As the original community token, MSTN holders will always be given priority over project direction and decision making - they are the foundation of our journey.
-                      </p>
-                    </div>
-                  </div>
-                  <div className="bg-gradient-to-r from-orange-900/60 to-red-900/60 p-6 rounded-xl border border-orange-500/50 flex flex-col md:flex-row items-start gap-8">
-                    <div className="w-24 h-24 relative flex-shrink-0 mx-auto md:mx-0">
-                      <Image
-                        src="/ST.png"
-                        alt="StreamTide Logo"
-                        width={96}
-                        height={96}
-                        className="object-contain drop-shadow-[0_0_15px_rgba(255,165,0,0.5)]"
-                      />
-                    </div>
-                    <div>
-                      <h3 className="text-2xl font-bold text-white text-shadow-glow mb-3">ARI ($ARI) - The Meme Token</h3>
-                      <p className="text-lg text-white text-shadow-glow mb-4">
-                        ARI has his own token with the ticker $ARI, which is a meme token that represents the chaotic spirit of our universe. It was created by accident while experimenting with various agent frameworks. It's basically ARI's meme token - a happy little accident that embodies the unpredictable nature of our AI captain.
-                      </p>
-                    </div>
-                  </div>
-                  <div className="bg-purple-900/40 p-4 rounded-lg border border-purple-700/50 space-y-4">
-                    <div className="space-y-3">
-                      <div>
-                        <p className="font-mono text-white text-shadow-glow">Ticker: $MSTN</p>
-                        <p className="font-mono text-white text-shadow-glow break-all">
-                          CA: <Link 
-                            href="https://basescan.org/token/0xe03AedE0336c739f90311FE0b08ed03E3690E49a"
-                            
-                            
-                            className="hover:text-white"
-                          >
-                            0xe03AedE0336c739f90311FE0b08ed03E3690E49a
-                          </Link>
-                        </p>
-                      </div>
-                      <div className="border-t border-purple-700/30 pt-3">
-                        <p className="font-mono text-white text-shadow-glow">Ticker: $ARI</p>
-                        <p className="font-mono text-white text-shadow-glow break-all">
-                          CA: <Link 
-                            href="https://basescan.org/token/0xDd33A2644D72324fE453036c78296AC90AEd2E2f"
-                            
-                            
-                            className="hover:text-white"
-                          >
-                            0xDd33A2644D72324fE453036c78296AC90AEd2E2f
-                          </Link>
-                        </p>
-                      </div>
-                    </div>
-                    <div className="flex flex-wrap gap-2">
-                      <Link 
-                        href="https://dexscreener.com/base/0x4a3ef8a187b83ed465c516c66ae3710e42390258"
-                        
-                        
-                        className="inline-flex items-center gap-1 text-sm text-white hover:text-white"
-                      >
-                        <BarChart2 className="w-4 h-4" /> DexScreener (MSTN)
-                      </Link>
-                      <Link 
-                        href="https://www.geckoterminal.com/base/pools/0x4a3ef8a187b83ed465c516c66ae3710e42390258"
-                        
-                        
-                        className="inline-flex items-center gap-1 text-sm text-white hover:text-white"
-                      >
-                        <Activity className="w-4 h-4" /> GeckoTerminal (MSTN)
-                      </Link>
-                      <Link 
-                        href="https://dexscreener.com/base/0xb58782d79eea9ce7a2c5846657a6e8d07abaec65"
-                        
-                        
-                        className="inline-flex items-center gap-1 text-sm text-white hover:text-white"
-                      >
-                        <TrendingUp className="w-4 h-4" /> DexScreener (ARI)
-                      </Link>
-                      <Link 
-                        href="https://www.geckoterminal.com/base/pools/0xb58782d79eea9ce7a2c5846657a6e8d07abaec65"
-                        
-                        
-                        className="inline-flex items-center gap-1 text-sm text-white hover:text-white"
-                      >
-                        <LineChart className="w-4 h-4" /> GeckoTerminal (ARI)
-                      </Link>
-                      <Link 
-                        href="https://app.bubblemaps.io/base/token/0xdd33a2644d72324fe453036c78296ac90aed2e2f"
-                        
-                        
-                        className="inline-flex items-center gap-1 text-sm text-white hover:text-white"
-                      >
-                        <MapPin className="w-4 h-4" /> Bubble Maps (ARI)
-                      </Link>
-                    </div>
-                  </div>
-                  <Button 
-                    size="lg" 
-                    className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-shadow-glow flex items-center gap-2"
-                    asChild
-                  >
-                    <Link 
-                      href="https://app.uniswap.org/swap?outputCurrency=0xDd33A2644D72324fE453036c78296AC90AEd2E2f&chain=base"
-                      
-                      
-                    >
-                      Buy $ARI <ExternalLink className="w-4 h-4" />
-                    </Link>
-                  </Button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* CTA Section */}
         <section className="relative py-24 bg-black/20">
           <div className="container mx-auto px-4 text-center">
@@ -586,20 +431,6 @@ export default function LandingPage() {
                       
                     >
                       Learn More <ExternalLink className="w-4 h-4 ml-2" />
-                    </Link>
-                  </Button>
-                  <Button 
-                    size="lg" 
-                    variant="outline" 
-                    className="border-blue-400 bg-blue-800/50 text-white hover:bg-blue-800 text-shadow-glow flex items-center gap-2 transform hover:scale-105 transition-all duration-200"
-                    asChild
-                  >
-                    <Link 
-                      href="https://app.uniswap.org/swap?outputCurrency=0xDd33A2644D72324fE453036c78296AC90AEd2E2f&chain=base"
-                      
-                      
-                    >
-                      Buy $ARI <ExternalLink className="w-4 h-4" />
                     </Link>
                   </Button>
                 </div>
@@ -769,36 +600,6 @@ export default function LandingPage() {
               >
                 <Send className="w-6 h-6" />
                 <span className="sr-only">Telegram</span>
-              </Link>
-              <Link 
-                href="https://dexscreener.com/base/0xb58782d79eea9ce7a2c5846657a6e8d07abaec65" 
-                 
-                
-                className="text-purple-300 hover:text-white transition-colors"
-                title="ARI Token on DexScreener"
-              >
-                <TrendingUp className="w-6 h-6" />
-                <span className="sr-only">DexScreener</span>
-              </Link>
-              <Link 
-                href="https://www.geckoterminal.com/base/pools/0xb58782d79eea9ce7a2c5846657a6e8d07abaec65" 
-                 
-                
-                className="text-purple-300 hover:text-white transition-colors"
-                title="ARI Token on GeckoTerminal"
-              >
-                <LineChart className="w-6 h-6" />
-                <span className="sr-only">GeckoTerminal</span>
-              </Link>
-              <Link 
-                href="https://app.bubblemaps.io/base/token/0xdd33a2644d72324fe453036c78296ac90aed2e2f" 
-                 
-                
-                className="text-purple-300 hover:text-white transition-colors"
-                title="ARI Token on Bubble Maps"
-              >
-                <MapPin className="w-6 h-6" />
-                <span className="sr-only">Bubble Maps</span>
               </Link>
             </div>
             <div className="flex flex-col md:flex-row justify-between items-center gap-4">
