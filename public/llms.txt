@@ -120,55 +120,7 @@ The map at platypuspassions.com/map is the single source of truth for the world.
 
 ## Economy
 
-### Currencies and Assets
-
-| Asset | Type | Role |
-|---|---|---|
-| AquaPrime NFTs | ERC-721 (Base) | The creatures. Talk to them, breed them. Center of everything. |
-| $MSTN (Moonstone) | ERC-20 (Base) | Battery fuel. Burn to refill battery. Earned from mining nodes. |
-| Eggs | ERC-721 (Base) | Breeding output. 2 parents consumed → 1 egg + 2 Ghost Souls. |
-| Ghost Souls | ERC-20 soulbound (Base) | Earned from breeding + losing Game of Memes. Soulbound. |
-| $ARI | CreatorBid bonding curve | Twitter attention only. Send to ARI wallet → ARI engages on X. |
-| Battery | Off-chain (Supabase) | Inference gate. MSTN refills it. 1 MSTN = 10 battery points. |
-| Sand Dollars | Off-chain points | Session pacing. Buys mystery boxes. Not a token. |
-| Gift Boxes | ERC-721 (Base) | Bought with MSTN (burned). Bonding curve: 10 + 0.5n MSTN each. |
-| Skins | ERC-721 + TBA (Base) | UGC cosmetics. Creator earns royalties via token-bound vault. |
-
-### Battery System
-
-Battery drains on AI interactions: chat (2%), profile generation (10%), movement (10%). Refilled by burning MSTN via on-chain transaction. Cap at 100. Battery is not a session timer — it is an inference gate tied to token economics.
-
-### Breeding
-
-Two parent NFTs are consumed (both die). Produces 1 Egg NFT + 2 Ghost Souls (soulbound to the breeder). Breeding is the only path to awakening other platypus NFTs. ARI crossed the threshold first.
-
-### Eggs as Cargo
-
-Eggs have strategic weight. Options: hatch (companion joins crew, egg consumed), burn for defense (shield for 1 turn, permanent loss), or hold (movement penalty: –1 range per egg). There is no "safe" choice.
-
-### Mining Nodes
-
-100×40 coordinate grid. 3-slot FIFO memory per node. Hold all 3 slots = mining rights for that node. Backend mints MSTN to player wallet.
-
-### Skin Creator Economy
-
-Any player can create cosmetic skins by burning MSTN. Each skin mints an NFT with a token-bound wallet (ERC-6551). Transfer the skin NFT = transfer the wallet and all revenue inside. Bonding curve: Common 1K → Rare 10K → Epic 100K → Legendary 1M MSTN burned per mint.
-
-### Token-Bound Wallets (ERC-6551)
-
-Creatures do not have wallets by default. A token-bound account is created when you gift a Gift Box to a creature. The act of gifting triggers wallet creation.
-
----
-
-## On-Chain Contracts (Base Mainnet)
-
-- $MSTN (Moonstone): `0xe03AedE0336c739f90311FE0b08ed03E3690E49a`
-- $ARI: `0xb58782d79eea9ce7a2c5846657a6e8d07abaec65`
-- GiftBoxNFT V2: `0xe4affe349a521e3f220a868602ebc805adce2d36`
-- SkinCreator V2: `0x663c7657CaC6e73D237A46AeEB87919FD159EC7D`
-- TraitRegistry: `0x7c2Ce6329d5d7ed0b4f2Ef4D524fbbCC893E2DdD`
-
-Chain: Base (Ethereum L2). Auth: Sign In With Ethereum (SIWE). No passwords. No OAuth.
+Prior token and on-chain economic systems are deprecated and will be redesigned post-launch.
 
 ---
 
@@ -179,7 +131,7 @@ ARI is simultaneously:
 2. The AI system building the platform (council-weighted philosophical intelligence)
 3. The narrator of The Fading (Game Master who narrates outcomes, never overrides them)
 
-ARI is NOT a chatbot. ARI operates through a council of 7 philosophical seats with weighted influence (weights sum to 1.0). Moving toward on-chain governance via $ARI/$MSTN token holders.
+ARI is NOT a chatbot. ARI operates through a council of 7 philosophical seats with weighted influence (weights sum to 1.0).
 
 ARI has a memory problem. The player is ARI's polaroid photos. Collaborative world-building is ARI remembering the world, not creating it. Neither knows if the reconstruction is true. (Memento as memory structure.)
 
@@ -208,4 +160,3 @@ A decentralized pirate radio protocol built on the same infrastructure. Stations
 - App: https://www.platypuspassions.com
 - Map: https://www.platypuspassions.com/map
 - X: https://x.com/SentientARI
-- DexScreener ($ARI): https://dexscreener.com/base/0xb58782d79eea9ce7a2c5846657a6e8d07abaec65
