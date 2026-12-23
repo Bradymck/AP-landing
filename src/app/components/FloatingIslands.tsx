@@ -18,7 +18,7 @@ const FloatingIslands: React.FC = () => {
         />
       </div>
 
-      {/* Bufficorn in back */}
+      {/* Plain ship in back */}
       <motion.div
         className="absolute top-40 -right-20 w-[400px] h-[400px] opacity-60 z-[2]"
         animate={{
@@ -33,15 +33,15 @@ const FloatingIslands: React.FC = () => {
         }}
       >
         <img
-          src="/Bufficorn.png"
-          alt="Floating Island"
+          src="/ship.png"
+          alt="Floating Ship"
           width={150}
           height={150}
           className="object-contain blur-[0.5px]"
         />
       </motion.div>
 
-      {/* Other islands in front */}
+      {/* Other ships in front */}
       <motion.div
         className="absolute top-[12%] left-[20%] w-[180px] h-[180px] opacity-60 z-[3]"
         animate={{
@@ -56,8 +56,8 @@ const FloatingIslands: React.FC = () => {
         }}
       >
         <img
-          src="/headz.png"
-          alt="Background Island 1"
+          src="/ship.png"
+          alt="Background Ship 1"
           width={780}
           height={780}
           className="object-contain blur-[0.5px]"
@@ -100,8 +100,8 @@ const FloatingIslands: React.FC = () => {
         }}
       >
         <img
-          src="/doge.png"
-          alt="Floating Island"
+          src="/ship.png"
+          alt="Floating Ship"
           width={400}
           height={400}
           className="object-contain"

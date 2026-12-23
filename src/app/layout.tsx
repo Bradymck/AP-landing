@@ -3,8 +3,21 @@ import type { Metadata } from 'next'
 import { ClientProviders } from './client-providers'
 
 export const metadata: Metadata = {
-  title: 'AquaPrime',
-  description: 'Welcome to the future of digital assets',
+  metadataBase: new URL('https://aquaprime.gg'),
+  title: 'AquaPrime — Indie Game Studio & Shared Universe',
+  description: 'AquaPrime is an indie game studio building strange, connected games in one universe — Platypus Passions, AquaPrime on OpenHome, and Moonshard.',
+  openGraph: {
+    title: 'AquaPrime — Indie Game Studio & Shared Universe',
+    description: 'An indie game studio building strange, connected games in one universe: Platypus Passions, AquaPrime Voice RPG on OpenHome, and Moonshard.',
+    url: 'https://aquaprime.gg',
+    siteName: 'AquaPrime',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'AquaPrime — Indie Game Studio & Shared Universe',
+    description: 'An indie game studio building strange, connected games in one universe: Platypus Passions, AquaPrime Voice RPG on OpenHome, and Moonshard.',
+  },
   icons: {
     icon: [
       { url: '/favicon.ico' },
